@@ -94,7 +94,7 @@ Hand-editing the URL to an ID that does not exist gives you the styled 404 page
 | `/contacts`          | List: search, sort, paginate — all held in the URL                |
 | `/contacts/new`      | Create form                                                       |
 | `/contacts/[id]`     | Detail view with edit/delete                                      |
-| `/contacts/[id]/edit`| Edit form (`PUT`, i.e. a full replacement)                        |
+| `/contacts/[id]/edit` | Edit form (`PUT`, i.e. a full replacement)                       |
 
 ## Layout
 
